@@ -1,4 +1,5 @@
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
+
 import {
   BookOpen,
   Clock,
@@ -23,102 +24,102 @@ export function CoursesPage() {
 
   const categories = [
     { id: "all", name: "All Courses" },
-    { id: "data-science", name: "Data Science" },
-    { id: "machine-learning", name: "Machine Learning" },
-    { id: "web-dev", name: "Web Development" },
-    { id: "cloud", name: "Cloud Computing" },
+    { id: "simulation", name: "Simulation" },
+    { id: "Advanced Data Engineering & Infrastructure", name: "Big-Data" },
+    { id: "Machine Learning", name: "AI/ML" },
+    { id: "Mathematical Optimization", name: "Mixed Integer Linear Programming"},
+    { id: "Optimization Techniques", name: "Linear programming" },
+    { id: "Software Testing", name: "ATRC"}
   ];
 
   const courses = [
     {
-      id: "1",
-      title: "Complete Data Science Masterclass",
-      category: "data-science",
+      id: "simulation",
+      title: "Large Simulation",
+      category: "simulation",
       description:
-        "Master data analysis, visualization, and statistical modeling with Python. Learn to extract insights from complex datasets.",
+        "Simulate and Evaluate telecommunication traffic scenarios in 5G mobile networks using the OMNeT++ simulation framework.",
       image:
-        "https://images.unsplash.com/photo-1760900199593-381d2716a970?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhJTIwc2NpZW5jZSUyMHRlY2hub2xvZ3klMjBhaXxlbnwxfHx8fDE3NzQ4NTk0NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      instructor: "Dr. Sarah Chen",
-      duration: "12 weeks",
+        "/images/simulation.png",
+      instructor: "Mr. Pankaj & Ms. Neha",
+      duration: "04 weeks",
       students: "2,450",
-      rating: 4.9,
-      level: "Beginner",
-      price: "$299",
+       rating: 4.9,
+      level: "Intermediate",
+      // price: "$299",
     },
     {
-      id: "2",
-      title: "Advanced Machine Learning & AI",
-      category: "machine-learning",
+      id: "datahandler",
+      title: "Optimized Big-Data Pipeline",
+      category: "Advanced Data Engineering & Infrastructure",
       description:
-        "Deep dive into neural networks, deep learning, and cutting-edge AI techniques. Build real-world ML applications.",
+        "Design a Framework to efficiently handle data streams, ensuring seamless ingestion, processing, and storage.",
       image:
-        "https://images.unsplash.com/photo-1589313388773-9e27fc31e1aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxweXRob24lMjBtYWNoaW5lJTIwbGVhcm5pbmclMjBuZXVyYWwlMjBuZXR3b3JrfGVufDF8fHx8MTc3NDg1OTY5NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      instructor: "Dr. Priya Patel",
-      duration: "16 weeks",
+        "images/dl.png",
+      instructor: "Mr Aniket & Mr. Adwait",
+      duration: "04 weeks",
       students: "1,890",
       rating: 4.8,
-      level: "Advanced",
-      price: "$399",
-    },
-    {
-      id: "3",
-      title: "Full Stack Web Development",
-      category: "web-dev",
-      description:
-        "Learn modern web development with React, Node.js, and databases. Build production-ready web applications.",
-      image:
-        "https://images.unsplash.com/photo-1687603863378-0761c86232bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXZlbG9wbWVudCUyMGNvZGluZyUyMGphdmFzY3JpcHR8ZW58MXx8fHwxNzc0ODU5Njk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      instructor: "James Wilson",
-      duration: "14 weeks",
-      students: "3,200",
-      rating: 4.9,
       level: "Intermediate",
-      price: "$349",
+      //price: "$399",
     },
     {
-      id: "4",
-      title: "Cloud Computing & DevOps",
-      category: "cloud",
+      id: "aiml",
+      title: "AI/ML",
+      category: "Machine Learning",
       description:
-        "Master AWS, Docker, Kubernetes, and CI/CD pipelines. Deploy and scale applications in the cloud.",
+        "Design and develop an AI/ML-based traffic prediction model to accurately forecast network congestion using historical and real-time throughput data.",
       image:
-        "https://images.unsplash.com/photo-1506399558188-acca6f8cbf41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbG91ZCUyMGNvbXB1dGluZyUyMHNlcnZlcnMlMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc3NDc2MTQ2OHww&ixlib=rb-4.1.0&q=80&w=1080",
-      instructor: "David Kumar",
-      duration: "10 weeks",
+        "images/ai.png",
+      instructor: "Mr. Neetiraj & Ms. Snehal",
+      duration: "04 weeks",
+      students: "3,200",
+      rating: 4.5,
+      level: "Intermediate",
+      //price: "$349",
+    },
+    {
+      id: "lpga",
+      title: "Linear Programming & Genetic Algorithm",
+      category: "Optimization Techniques",
+      description:
+        "To determine the optimal flow distribution for all commodities that maximizes total throughput from all sources to all destinations, minimizes total transmission cost, and restricts routing exclusively to the K-shortest paths between each source - destination pair.",
+      image:
+        "images/lp.png",
+      instructor: "Mr. Pratik & Mr. Akash",
+      duration: "04 weeks",
       students: "1,650",
       rating: 4.7,
       level: "Intermediate",
-      price: "$329",
+      //price: "$329",
     },
     {
-      id: "5",
-      title: "Python Programming Fundamentals",
-      category: "data-science",
+      id: "milp",
+      title: "Mixed Integer Linear Programming",
+      category: "Mathematical Optimization",
       description:
-        "Start your programming journey with Python. Learn syntax, data structures, and problem-solving skills.",
-      image:
-        "https://images.unsplash.com/photo-1702047048032-e734daa2473d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9ncmFtbWluZyUyMGNvZGUlMjBsYXB0b3AlMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzc0ODU5Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      instructor: "Michael Rodriguez",
-      duration: "8 weeks",
+        "Introduction to  an edge-based Graph Neural Network (GNN) that learns to optimize network traffic routing by mimicking the results of a Mixed Integer Linear Programming (MILP) formulation, aiming to minimize maximum link utilization (MLU) in real time.",
+      image: "images/milp2.png",
+      instructor: "Mr. Saurav",
+      duration: "04 weeks",
       students: "4,100",
       rating: 4.8,
-      level: "Beginner",
-      price: "$199",
+      level: "Intermediate",
+      //price: "$199",
     },
     {
-      id: "6",
-      title: "Computer Vision & Image Processing",
-      category: "machine-learning",
+      id: "atrc",
+      title: "Acceptance Test Readiness Criteria",
+      category: "Software Testing",
       description:
-        "Learn to build AI systems that can see and understand visual data. Work with OpenCV, CNNs, and more.",
-      image:
-        "https://images.unsplash.com/photo-1764720573370-5008f1ccc9fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBlZHVjYXRpb24lMjB0ZWNobm9sb2d5JTIwY2xhc3Nyb29tfGVufDF8fHx8MTc3NDg1OTQ3MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      instructor: "Dr. Lisa Zhang",
+        "To verify that the system complies with all functional, performance, and safety requirements to ensure readiness for operational deployment.",
+      image:"images/ats.png",
+      instructor: "Mr. Pratik, Mr. Akash. Mr. Aniket & Mr. Adwait",
       duration: "12 weeks",
       students: "1,320",
-      rating: 4.9,
-      level: "Advanced",
-      price: "$379",
+      rating: 4.6,
+      level: "Intermediate",
+      //price: "$379",
     },
   ];
 
@@ -260,7 +261,7 @@ export function CoursesPage() {
                   <div className="flex items-center justify-between pt-4 border-t">
                     <div>
                       <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                        {course.price}
+                        {/* {course.price} */}
                       </span>
                     </div>
                     <Link to={`/courses/${course.id}`}>
@@ -318,6 +319,7 @@ export function CoursesPage() {
                 title: "Concept-Focused Content",
                 description: "Learn through clear explanations and practical examples",
               },
+
             ].map((benefit, index) => (
               <Card key={index} className="text-center border-2">
                 <CardContent className="p-6">

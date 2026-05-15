@@ -1,4 +1,6 @@
-import { useParams, Link } from "react-router";
+import { useParams, Link } from "react-router-dom";
+import { courses } from "../data/courses";
+
 import {
   BookOpen,
   Clock,
@@ -19,104 +21,114 @@ import { Progress } from "../components/ui/progress";
 import { useState } from "react";
 import { FloatingChatbot } from "../components/FloatingChatbot";
 
+
 export function CourseDetail() {
   const { courseId } = useParams();
-  const [enrollmentProgress] = useState(0);
+  const course = courses[courseId as string];
 
-  // Mock course data - in a real app, this would come from an API
-  const course = {
-    id: courseId,
-    title: "Complete Data Science Masterclass",
-    description:
-      "Master data analysis, visualization, and statistical modeling with Python. This comprehensive course takes you from beginner to advanced level in data science.",
-    longDescription:
-      "This comprehensive data science course covers everything you need to become a proficient data scientist. You'll learn Python programming, data manipulation with Pandas, data visualization with Matplotlib and Seaborn, statistical analysis, machine learning algorithms, and much more. Through hands-on projects and real-world case studies, you'll gain practical experience that employers value.",
-    image:
-      "https://images.unsplash.com/photo-1760900199593-381d2716a970?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhJTIwc2NpZW5jZSUyMHRlY2hub2xvZ3klMjBhaXxlbnwxfHx8fDE3NzQ4NTk0NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    instructor: {
-      name: "Dr. Sarah Chen",
-      bio: "Former Stanford professor with 15+ years in AI research",
-      image:
-        "https://images.unsplash.com/photo-1758873268663-5a362616b5a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwdGVhbSUyMGNvbGxhYm9yYXRpb24lMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzc0ODAxNzM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    },
-    duration: "12 weeks",
-    students: "2,450",
-    rating: 4.9,
-    level: "Beginner",
-    price: "$299",
-    curriculum: [
-      {
-        module: "Module 1: Python Fundamentals",
-        lessons: [
-          "Introduction to Python",
-          "Variables and Data Types",
-          "Control Flow and Loops",
-          "Functions and Modules",
-        ],
-      },
-      {
-        module: "Module 2: Data Manipulation with Pandas",
-        lessons: [
-          "Introduction to Pandas",
-          "DataFrames and Series",
-          "Data Cleaning Techniques",
-          "Merging and Joining Data",
-        ],
-      },
-      {
-        module: "Module 3: Data Visualization",
-        lessons: [
-          "Matplotlib Basics",
-          "Advanced Plotting Techniques",
-          "Seaborn for Statistical Graphics",
-          "Interactive Visualizations",
-        ],
-      },
-      {
-        module: "Module 4: Statistical Analysis",
-        lessons: [
-          "Descriptive Statistics",
-          "Probability Distributions",
-          "Hypothesis Testing",
-          "Correlation and Regression",
-        ],
-      },
-      {
-        module: "Module 5: Machine Learning Basics",
-        lessons: [
-          "Introduction to ML",
-          "Supervised Learning",
-          "Unsupervised Learning",
-          "Model Evaluation",
-        ],
-      },
-      {
-        module: "Module 6: Final Project",
-        lessons: [
-          "Project Planning",
-          "Data Collection and Preparation",
-          "Analysis and Modeling",
-          "Presentation and Deployment",
-        ],
-      },
-    ],
-    skills: [
-      "Python Programming",
-      "Data Analysis",
-      "Statistical Modeling",
-      "Machine Learning",
-      "Data Visualization",
-      "Pandas & NumPy",
-      "Real-world Projects",
-      "Problem Solving",
-    ],
-    requirements: [
-      "Basic computer skills",
-      "No prior programming experience required",
-      "Computer with internet connection",
-      "Dedication to learn (10-15 hours/week)",
-    ],
-  };
+  if (!course) {
+    return <div>Course not found</div>;
+  }
+
+  // For Simulation course:
+
+  // const course = {
+  //   id: courseId,
+  //   title: "Large Simulation",
+  //   description:
+  //     "Simulate and Evaluate telecommunication traffic scenarios in 5G mobile networks using the OMNeT++ simulation framework.",
+  //   longDescription:
+  //   "Simulate and Evaluate telecommunication traffic scenarios in 5G mobile networks using the OMNeT++ simulation framework. The study focuses on a realistic urban environment (Pune city using the Manhattan mobility model) to analyze network behavior under dense user conditions.",
+  //   image:
+  //     "/images/simulation.png",
+  //   instructor: {
+  //     name: "Mr Pankaj & Ms. Neha",
+  //     bio: "Project Engineers",
+  //     image:"/images/cdac-logo.png",   
+  //     },
+  //   duration: "04 weeks",
+  //   students: "2,450",
+  //   rating: 4.9,
+  //   level: "Intermediate",
+  //   price: "$299",
+  //   curriculum: [
+  //     {
+  //       module: "Module 1: Python Fundamentals",
+  //       lessons: [
+  //         "Introduction to Python",
+  //         "Variables and Data Types",
+  //         "Control Flow and Loops",
+  //         "Functions and Modules",
+  //       ],
+  //     },
+  //     {
+  //       module: "Module 2: Data Manipulation with Pandas",
+  //       lessons: [
+  //         "Introduction to Pandas",
+  //         "DataFrames and Series",
+  //         "Data Cleaning Techniques",
+  //         "Merging and Joining Data",
+  //       ],
+  //     },
+  //     {
+  //       module: "Module 3: Data Visualization",
+  //       lessons: [
+  //         "Matplotlib Basics",
+  //         "Advanced Plotting Techniques",
+  //         "Seaborn for Statistical Graphics",
+  //         "Interactive Visualizations",
+  //       ],
+  //     },
+  //     {
+  //       module: "Module 4: Statistical Analysis",
+  //       lessons: [
+  //         "Descriptive Statistics",
+  //         "Probability Distributions",
+  //         "Hypothesis Testing",
+  //         "Correlation and Regression",
+  //       ],
+  //     },
+  //     {
+  //       module: "Module 5: Machine Learning Basics",
+  //       lessons: [
+  //         "Introduction to ML",
+  //         "Supervised Learning",
+  //         "Unsupervised Learning",
+  //         "Model Evaluation",
+  //       ],
+  //     },
+  //     {
+  //       module: "Module 6: Final Project",
+  //       lessons: [
+  //         "Project Planning",
+  //         "Data Collection and Preparation",
+  //         "Analysis and Modeling",
+  //         "Presentation and Deployment",
+  //       ],
+  //     },
+  //   ],
+  //   skills: [
+  //         "5G Network Fundamentals",
+  //         "OMNeT++ Simulation",
+  //         "Telecommunication Traffic Analysis",
+  //         "Urban Mobility Modeling",
+  //         "Manhattan Mobility Framework",
+  //         "Network Performance Evaluation",
+  //         "Dense User Scenario Testing",
+  //         "Real-world Smart City Simulation",
+  //         "Latency & Throughput Analysis",
+  //         "Wireless Infrastructure Optimization",
+  //         "Simulation-Based Problem Solving",
+  //         "Practical Telecom Research",
+  //   ],
+  //   requirements: [
+  //     "Basic understanding of networking concepts",
+  //     "Familiarity with computer systems and simulations",
+  //     "OMNeT++ installation and setup capability",
+  //     "Computer with adequate processing power",
+  //     "Analytical and problem-solving mindset"
+  //   ],
+  // };
 
   return (
     <div>
@@ -180,24 +192,36 @@ export function CourseDetail() {
                     </div>
                     <div className="text-center">
                       <div className="mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-4xl font-bold text-transparent">
-                        {course.price}
+                        {/* {course.price} */}
                       </div>
-                      <Button
-                        size="lg"
-                        className="mb-2 w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700"
-                      >
-                        Enroll Now
-                      </Button>
-                      <p className="text-sm text-gray-600">
+
+
+                    {/* To redire to the moodle from course: */}
+                    <a href={course.moodleLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <Button
+                      size="lg"
+                      className="mb-2 w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700"
+                    >
+                      Enroll Now
+                    </Button>
+                  </a>
+
+
+
+
+                      {/* <p className="text-sm text-gray-600">
                         30-day money-back guarantee
-                      </p>
+                      </p> */}
                     </div>
 
                     <div className="border-t pt-4 space-y-3">
-                      <div className="flex items-center gap-3 text-sm">
+                      {/* <div className="flex items-center gap-3 text-sm">
                         <PlayCircle className="w-5 h-5 text-blue-600" />
                         <span>48 video lectures</span>
-                      </div>
+                      </div> */}
                       <div className="flex items-center gap-3 text-sm">
                         <Download className="w-5 h-5 text-blue-600" />
                         <span>Downloadable resources</span>
@@ -223,10 +247,14 @@ export function CourseDetail() {
       <section className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <Tabs defaultValue="overview" className="space-y-8">
-            <TabsList className="grid w-full grid-cols-4 lg:w-auto">
+
+            {/* <TabsList className="grid w-full grid-cols-4 lg:w-auto"> */}  
+                {/* remove curriculum from courses */}
+                <TabsList className="grid w-full grid-cols-3 lg:w-auto">
+
               <TabsTrigger value="overview">Overview</TabsTrigger>
-              <TabsTrigger value="curriculum">Curriculum</TabsTrigger>
-              <TabsTrigger value="instructor">Instructor</TabsTrigger>
+              {/* <TabsTrigger value="curriculum">Curriculum</TabsTrigger> */}
+              <TabsTrigger value="instructor">Team</TabsTrigger>
               <TabsTrigger value="reviews">Reviews</TabsTrigger>
             </TabsList>
 
@@ -269,7 +297,10 @@ export function CourseDetail() {
               </Card>
             </TabsContent>
 
-            <TabsContent value="curriculum" className="space-y-4">
+
+{/* Commnent out curriculum box: */}
+
+            {/* <TabsContent value="curriculum" className="space-y-4">
               <h2 className="text-3xl font-bold mb-6">Course Curriculum</h2>
               {course.curriculum.map((module, moduleIndex) => (
                 <Card key={moduleIndex}>
@@ -297,7 +328,7 @@ export function CourseDetail() {
                   </CardContent>
                 </Card>
               ))}
-            </TabsContent>
+            </TabsContent> */}
 
             <TabsContent value="instructor">
               <Card>
@@ -318,7 +349,7 @@ export function CourseDetail() {
                       <div className="flex gap-4 text-sm text-gray-600">
                         <div className="flex items-center gap-2">
                           <Star className="w-4 h-4" />
-                          <span>4.9 Instructor Rating</span>
+                          {/* <span>4.9 Instructor Rating</span>
                         </div>
                         <div className="flex items-center gap-2">
                           <Users className="w-4 h-4" />
@@ -326,28 +357,32 @@ export function CourseDetail() {
                         </div>
                         <div className="flex items-center gap-2">
                           <BookOpen className="w-4 h-4" />
-                          <span>8 Courses</span>
+                          <span>8 Courses</span> */}
+
+                          <span className="flex items-center gap-2" >Domain Specialists</span>
+                          <span className="flex items-center gap-2" >Research & Development Team</span>
+                          <span className="flex items-center gap-2" >Deployment-Focused Learning</span>
                         </div>
                       </div>
                     </div>
                   </div>
                   <p className="text-gray-700 leading-relaxed">
-                    Dr. Sarah Chen is a renowned data scientist and educator with
-                    over 15 years of experience in artificial intelligence and
-                    machine learning. She holds a PhD from Stanford University and
-                    has published over 50 research papers in top-tier conferences.
-                    Her teaching style combines rigorous academic foundations with
-                    practical, real-world applications, making complex topics
-                    accessible to students of all levels.
+
+
+
+
+
                   </p>
                 </CardContent>
               </Card>
             </TabsContent>
 
+{/* Stars and Review sample: */}
             <TabsContent value="reviews" className="space-y-4">
               <Card>
+
                 <CardContent className="p-8">
-                  <div className="flex items-center gap-8 mb-8">
+                  {/* <div className="flex items-center gap-8 mb-8">
                     <div className="text-center">
                       <div className="text-6xl font-bold text-gray-900">
                         {course.rating}
@@ -379,32 +414,34 @@ export function CourseDetail() {
                         </div>
                       ))}
                     </div>
-                  </div>
+                  </div> */}
+
 
                   {/* Sample Reviews */}
+
                   <div className="space-y-6">
                     {[
                       {
                         name: "John Smith",
                         rating: 5,
                         comment:
-                          "Excellent course! The content is well-structured and the instructor explains complex concepts in an easy-to-understand way.",
+                          "The content is well-structured and the instructor explains complex concepts in an easy-to-understand way.",
                         date: "2 weeks ago",
                       },
-                      {
-                        name: "Emily Chen",
-                        rating: 5,
-                        comment:
-                          "This course exceeded my expectations. The hands-on projects really helped solidify my understanding of data science concepts.",
-                        date: "1 month ago",
-                      },
-                      {
-                        name: "Michael Brown",
-                        rating: 4,
-                        comment:
-                          "Great course overall. Would have liked more advanced topics, but perfect for beginners and intermediate learners.",
-                        date: "2 months ago",
-                      },
+                      // {
+                      //   name: "Emily Chen",
+                      //   rating: 5,
+                      //   comment:
+                      //     "This course exceeded my expectations. The hands-on projects really helped solidify my understanding of data science concepts.",
+                      //   date: "1 month ago",
+                      // },
+                      // {
+                      //   name: "Michael Brown",
+                      //   rating: 4,
+                      //   comment:
+                      //     "Great course overall. Would have liked more advanced topics, but perfect for beginners and intermediate learners.",
+                      //   date: "2 months ago",
+                      // },
                     ].map((review, index) => (
                       <div
                         key={index}
@@ -421,11 +458,10 @@ export function CourseDetail() {
                                 {[...Array(5)].map((_, i) => (
                                   <Star
                                     key={i}
-                                    className={`w-4 h-4 ${
-                                      i < review.rating
-                                        ? "fill-yellow-400 text-yellow-400"
-                                        : "text-gray-300"
-                                    }`}
+                                    className={`w-4 h-4 ${i < review.rating
+                                      ? "fill-yellow-400 text-yellow-400"
+                                      : "text-gray-300"
+                                      }`}
                                   />
                                 ))}
                               </div>
@@ -439,6 +475,7 @@ export function CourseDetail() {
                       </div>
                     ))}
                   </div>
+
                 </CardContent>
               </Card>
             </TabsContent>

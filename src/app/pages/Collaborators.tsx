@@ -1,6 +1,7 @@
 import { Linkedin, Mail, Github } from "lucide-react";
 import { Card, CardContent } from "../components/ui/card";
 import { Button } from "../components/ui/button";
+import { Link } from "react-router-dom";
 
 export function Collaborators() {
   const team = [
@@ -172,9 +173,14 @@ export function Collaborators() {
           <p className="text-xl mb-8 text-white/90">
             Learn from the best and become part of our growing network of tech professionals
           </p>
-          <Button size="lg" variant="secondary" className="text-lg px-8">
-            Explore Courses
-          </Button>
+          
+{/* to make Explore courses re-direct to courses tab*/}
+          <Link to="/courses">
+            <Button size="lg" variant="secondary" className="text-lg px-8">
+              Explore Courses
+            </Button>
+          </Link>
+
         </div>
       </section>
     </div>

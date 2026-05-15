@@ -1,4 +1,4 @@
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, Users, Award, Sparkles } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Card, CardContent } from "../components/ui/card";
@@ -38,31 +38,34 @@ export function Home() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 via-purple-600/10 to-pink-600/10" />
-        <div className="max-w-7xl mx-auto relative">
-          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(460px,1.2fr)] lg:gap-14">
-            <div className="space-y-8 max-w-2xl">
+      
+      <section className="relative pb-20 overflow-hidden">
+         <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 via-purple-600/10 to-pink-600/10" />
+ 
+         <div className="relative">
+            <div className="x-[0.5in] overflow-hidden shadow-2xl rounded-3xl">
+               <img
+                 src="/images/cdac-pune.png"
+                 alt="C-DAC Pune"
+                 className="block w-full h-auto object-contain"
+
+               />
+             </div>
+
+            <div className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-14 lg:px-8">
+              <div className="mx-auto max-w-5xl space-y-7 text-center">
               
-              {/* <div className="inline-block">
-                <span className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-4 py-2 rounded-full text-sm">
-                  Mathematical Parallel Programming Lab
-                </span>
-              </div> */}
-              
-              <MPPLABLogo showSubtitle />
-              <h1 className="text-5xl lg:text-6xl font-bold leading-tight">
-                Learn Mathematics and Parallel Programming with{" "}
-                <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                  MPPLAB
-                </span>
+                <h1 className="text-3xl font-bold leading-tight text-slate-950 sm:text-4xl lg:text-5xl">
+                Learn Parallel Programming and
+                <span className="block">High-Performance Computing</span>
               </h1>
-              <p className="max-w-xl text-xl leading-8 text-gray-600">
+
+              <p className="mx-auto max-w-3xl text-xl leading-8 text-gray-600">
                 Explore structured learning in mathematical foundations,
                 parallel programming, and applied computing through practical
                 content, guided study, and project-oriented support.
               </p>
-              <div className="flex flex-wrap gap-4">
+              <div className="flex flex-wrap justify-center gap-4">
                 <Link to="/courses">
                   <Button
                     size="lg"
@@ -78,15 +81,6 @@ export function Home() {
                   </Button>
                 </Link>
               </div>
-            </div>
-
-            <div className="relative min-h-[360px] sm:min-h-[460px] lg:min-h-[560px]">
-              <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-r from-blue-600/25 to-purple-600/25 blur-3xl" />
-              <img
-                src= 'images/mpplab-image.jpg'
-                alt="Modern education technology"
-                className="relative h-full w-full rounded-[2rem] object-cover shadow-2xl"
-              />
             </div>
           </div>
         </div>
@@ -149,7 +143,7 @@ export function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <img
-                src = '/images/platform.png'
+                src = '/images/our-platform.png'
                 alt="Data science and AI"
                 className="rounded-3xl shadow-2xl"
               />
