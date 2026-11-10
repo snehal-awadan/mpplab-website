@@ -3,9 +3,9 @@ import { courses } from "../data/courses";
 
 import {
   BookOpen,
-  Clock,
-  Users,
-  Star,
+  //Clock,
+ // Users,
+  //Star,
   Award,
   CheckCircle,
   PlayCircle,
@@ -153,16 +153,16 @@ export function CourseDetail() {
 
                 <div className="flex flex-wrap gap-6 text-white/90">
                   <div className="flex items-center gap-2">
-                    <Star className="w-5 h-5 fill-yellow-400 text-yellow-400" />
-                    <span className="font-semibold">{course.rating}</span>
+                    {/* <Star className="w-5 h-5 fill-yellow-400 text-yellow-400" /> */}
+                    {/* <span className="font-semibold">{course.rating}</span> */}
                   </div>
                   <div className="flex items-center gap-2">
-                    <Users className="w-5 h-5" />
-                    <span>{course.students} students</span>
+                    {/* <Users className="w-5 h-5" /> */}
+                    {/* <span>{course.students} students</span> */}
                   </div>
                   <div className="flex items-center gap-2">
-                    <Clock className="w-5 h-5" />
-                    <span>{course.duration}</span>
+                    {/* <Clock className="w-5 h-5" /> */}
+                    {/* <span>{course.duration}</span> */}
                   </div>
                 </div>
 
@@ -250,12 +250,12 @@ export function CourseDetail() {
 
             {/* <TabsList className="grid w-full grid-cols-4 lg:w-auto"> */}  
                 {/* remove curriculum from courses */}
-                <TabsList className="grid w-full grid-cols-3 lg:w-auto">
+                <TabsList className="grid w-full grid-cols-1 lg:w-auto">
 
               <TabsTrigger value="overview">Overview</TabsTrigger>
               {/* <TabsTrigger value="curriculum">Curriculum</TabsTrigger> */}
-              <TabsTrigger value="instructor">Team</TabsTrigger>
-              <TabsTrigger value="reviews">Reviews</TabsTrigger>
+              {/* <TabsTrigger value="instructor">Team</TabsTrigger> */}
+              {/* <TabsTrigger value="reviews">Reviews</TabsTrigger> */}
             </TabsList>
 
             <TabsContent value="overview" className="space-y-8">
@@ -348,7 +348,7 @@ export function CourseDetail() {
                       </p>
                       <div className="flex gap-4 text-sm text-gray-600">
                         <div className="flex items-center gap-2">
-                          <Star className="w-4 h-4" />
+                          {/* <Star className="w-4 h-4" /> */}
                           {/* <span>4.9 Instructor Rating</span>
                         </div>
                         <div className="flex items-center gap-2">
@@ -455,7 +455,7 @@ export function CourseDetail() {
                             <p className="font-semibold">{review.name}</p>
                             <div className="flex items-center gap-2">
                               <div className="flex gap-1">
-                                {[...Array(5)].map((_, i) => (
+                                {/* {[...Array(5)].map((_, i) => (
                                   <Star
                                     key={i}
                                     className={`w-4 h-4 ${i < review.rating
@@ -463,7 +463,7 @@ export function CourseDetail() {
                                       : "text-gray-300"
                                       }`}
                                   />
-                                ))}
+                                ))} */}
                               </div>
                               <span className="text-sm text-gray-600">
                                 {review.date}

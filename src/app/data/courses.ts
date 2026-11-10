@@ -1,5 +1,3 @@
-
-
 export interface Course {
   id: string;
   title: string;
@@ -11,9 +9,9 @@ export interface Course {
     bio: string;
     image: string;
   };
-  duration: string;
-  students: string;
-  rating: number;
+  // duration: string;
+  // students: string;
+  // rating: number;
   level: string;
 
   //price: string;
@@ -33,7 +31,7 @@ export const courses: Record<string, Course> = {
     simulation:
     {
     id: "simulation",
-    title: "Large Simulation",
+    title: "5G Network Simulation and Performance Evaluation in an Urban Environment",
     description:
       "Simulate and Evaluate telecommunication traffic scenarios in 5G mobile networks using the OMNeT++ simulation framework.",
     longDescription:
@@ -42,15 +40,15 @@ export const courses: Record<string, Course> = {
       "/images/simulation.png",
     instructor: {
       name: "Mr Pankaj & Ms. Neha",
-      bio: "Project Engineers",
+      bio: "Module Contributors",
       image:"/images/cdac-logo.png",   
       },
-    duration: "04 weeks",
-    students: "2,450",
-    rating: 4.9,
-    level: "Intermediate",
+    // duration: "04 weeks",
+    // students: "2,450",
+    // rating: 4.9,
+    level: "Basics",
     //price: "$299",
-    moodleLink: "http://10.208.11.173/moodle/",
+    moodleLink: "http://10.208.11.173/moodle/login/index.php",
 
     // Sample of Corriculum added into course as tab:
 
@@ -140,7 +138,7 @@ export const courses: Record<string, Course> = {
     datahandler:
     {
     id: "dataHandler",
-    title: "Optimized Big-Data Pipeline",
+    title: "HPC-Based Distributed Data Pipeline",
     description:
       "Design a Framework to efficiently handle data streams, ensuring seamless ingestion, processing, and storage.",
     longDescription:
@@ -149,15 +147,15 @@ export const courses: Record<string, Course> = {
       "/images/dl.png",
     instructor: {
       name: "Mr Aniket & Mr.Adwait",
-      bio: "Project Engineers",
+      bio: "Module Contributors",
       image:"/images/cdac-logo.png",   
       },
-    duration: "04 weeks",
-    students: "2,450",
-    rating: 4.9,
-    level: "Intermediate",
+    // duration: "02 weeks",
+    // students: "2,450",
+    // rating: 4.9,
+    level: "Basics",
     //price: "$299",
-    moodleLink: "http://10.208.11.173/moodle/",
+    moodleLink: "http://10.208.11.173/moodle/login/index.php",
     
     skills: [
       "Big Data Architecture Fundamentals",
@@ -186,25 +184,26 @@ export const courses: Record<string, Course> = {
     aiml:
     {
     id: "aiml",
-    title: "AI/ML",
+    title: "AI/ML-Based Congestion Prediction and Anomaly Detection in Telecom Networks",
     description:
-      "Design and develop an AI/ML-based traffic prediction model to accurately forecast network congestion using historical and real-time throughput data.",
+      //"Design and develop an AI/ML-based traffic prediction model to accurately forecast network congestion using historical and real-time throughput data.",
+      "The course explores AI/ML techniques to improve telecom network monitoring through network congestion prediction and anomaly detection. It uses historical network traffic data to forecast congestion patterns and unsupervised learning models to identify unusual network behaviour that may indicate potential threats or disruptions.",
     longDescription:
       "The course focuses on developing intelligent models to support real-time, telecom-specific use cases by leveraging live streaming data from the data pipeline, particularly through the data handler layer.",
         image:
-      "/images/ai.png",
+      "/images/ai-ml.png",
     instructor: {
       name: "Mr Neetiraj & Ms. Snehal",
-      bio: "Project Engineers",
+      bio: "Module Contributors",
       image:"/images/cdac-logo.png",   
       },
-    duration: "04 weeks",
-    students: "2,450",
-    rating: 4.9,
-    level: "Intermediate",
+    // duration: "02 weeks",
+    // students: "2,450",
+    // rating: 4.9,
+    level: "Basics",
     //price: "$299",
-     moodleLink: "http://10.208.11.173/moodle/",
-
+     moodleLink: "http://10.208.11.173/moodle/login/index.php",
+    
     skills: [
       "AI/ML Model Development for Traffic Prediction",
       "Network Congestion Forecasting",
@@ -230,47 +229,40 @@ export const courses: Record<string, Course> = {
     lpga:
     {
     id: "lpga",
-    title: "Linear Programming & Genetic Algorithm",
+    title: "Multicommodity Network Flow Optimization",
     description:
-        "To determine the optimal flow distribution for all commodities that maximizes total throughput from all sources to all destinations, minimizes total transmission cost, and restricts routing exclusively to the K-shortest paths between each source - destination pair.",
+        "The study of the Multicommodity Flow Problem solved by using variants of the Multi-Objective Genetic Algorithm (MOGA) approach rather than the conventional linear programming.",
     longDescription:
-    " ",
+    "This course explores the Multicommodity Flow Problem using Multi-Objective Genetic Algorithms (MOGA) as an alternative to conventional Linear Programming approaches. It introduces different strategies for population initialization and crossover operations to obtain feasible solutions based on network topology and traffic demands between source-destination pairs. The course also examines parallel implementation of genetic algorithms, highlighting their computational efficiency and scalability for solving large-scale network optimization problems.",
     image:
-      "/images/lp.png",
+      "/images/Moga.png",
     instructor: {
-      name: "Mr Pratik & Mr. Akash",
-      bio: "Project Engineers",
+      name: "Mr. Akash & Mr Pratik",
+      bio: "Module Contributors",
       image:"/images/cdac-logo.png",   
       },
-    duration: "04 weeks",
-    students: "2,450",
-    rating: 4.9,
-    level: "Intermediate",
+    // duration: "02 weeks",
+    // students: "2,450",
+    // rating: 4.9,
+    level: "Basics",
     //price: "$299",
-     moodleLink: "http://10.208.11.173/moodle/",
+     moodleLink: "http://10.208.11.173/moodle/login/index.php",
    
     skills: [
-      "Linear Programming Fundamentals",
-      "Genetic Algorithm Optimization Techniques",
-      "Multi-Commodity Flow Optimization",
-      "Network Throughput Maximization",
-      "Transmission Cost Minimization",
-      "K-Shortest Path Routing Strategies",
-      "Mathematical Modeling for Network Systems",
-      "Constraint-Based Optimization",
-      "Evolutionary Computation Methods",
-      "Resource Allocation in Communication Networks",
-      "Real-World Traffic Engineering Solutions",
+    "Understand the Multicommodity Flow Problem and its applications in network optimization.",
+    "Explore Multi-Objective Genetic Algorithm approaches as alternatives to conventional Linear Programming.",
+    "Learn different strategies for generating initial populations and designing crossover operations.",
+    "Develop feasible flow solutions based on network topology and source-destination traffic demands.",
+    "Understand how parallel computing accelerates genetic algorithm execution.",
+    "Explore scalability and parallel implementation of MOGA for large-scale network optimization."
     ],
 
     requirements: [
-      "Basic understanding of mathematics and optimization concepts",
-      "Familiarity with algorithms and problem-solving techniques",
-      "Knowledge of network routing fundamentals",
-      "Understanding of linear programming or operations research is beneficial",
-      "Interest in optimization and computational intelligence",
-      "Programming experience (Python, MATLAB, or similar) is helpful",
-      "Analytical and logical reasoning skills",
+   "Basic understanding of graph theory and network concepts.",
+   "Familiarity with optimization techniques and mathematical programming.",
+   "Basic knowledge of Genetic Algorithms is beneficial but not mandatory.",
+   "Fundamental programming knowledge is recommended.",
+   "An introductory understanding of parallel computing is helpful."
     ],
 
     },
@@ -280,45 +272,37 @@ export const courses: Record<string, Course> = {
     milp:
     {
     id: "milp",
-    title: "Mixed Integer Linear Programming",
+    title: "NSM-MPPLab HPC System Architecture",
     description:
-      "Introduction to  an edge-based Graph Neural Network (GNN) that learns to optimize network traffic routing by mimicking the results of a Mixed Integer Linear Programming (MILP) formulation, aiming to minimize maximum link utilization (MLU) in real time.",
+        "An introductory course that familiarizes learners with the NSM-MPPLab High-Performance Computing (HPC) environment, its computing resources.",
     longDescription:
-        "This course introduces an advanced edge-based Graph Neural Network (GNN) framework designed to optimize network traffic routing in real time by approximating the solutions of Mixed Integer Linear Programming (MILP) models. The system leverages graph-based deep learning techniques to analyze dynamic network states, predict optimal routing strategies, and minimize Maximum Link Utilization (MLU) across communication paths. By combining the mathematical precision of MILP with the speed and scalability of GNNs, learners will explore how intelligent routing decisions can be automated for large-scale modern networks.",
+        "This course introduces learners to the NSM-MPPLab HPC environment and helps them understand how its computing resources work together to support high-performance scientific and computational workloads. Learners will explore the fundamentals of CPU and GPU computing, parallel processing, storage, and system connectivity. The course also provides an understanding of how computing resources are organized and utilized to execute computational tasks efficiently, building a foundation for working with HPC systems.",
     image:
-      "/images/milp2.png",
+      "/images/our-platform.png",
     instructor: {
-      name: "Mr Saurav",
-      bio: "Project Engineers",
+      name: "Mr Pratik",
+      bio: "Module Contributors",
       image:"/images/cdac-logo.png",   
       },
-    duration: "04 weeks",
-    students: "2,450",
-    rating: 4.9,
-    level: "Intermediate",
+    // duration: "02 weeks",
+    // students: "2,450",
+    // rating: 4.9,
+    level: "Basics",
     //price: "$299",
-     moodleLink: "http://10.208.11.173/moodle/",
+     moodleLink: "http://10.208.11.173/moodle/login/index.php",
     
     skills: [
-      "Mixed Integer Linear Programming (MILP) Fundamentals",
-      "Graph Neural Network (GNN) Architecture Design",
-      "Edge-based Neural Network Modeling",
-      "Real-time Traffic Routing Optimization",
-      "Maximum Link Utilization (MLU) Minimization",
-      "Network Congestion Prediction",
-      "Supervised Learning from MILP Solutions",
-      "Traffic Engineering for Communication Networks",
-      "Graph-based Data Representation",
-      "Deep Learning for Network Systems",
+      "Understand the fundamentals and purpose of High-Performance Computing.",
+      "Identify the key components of the NSM-MPPLab HPC environment.",
+      "Understand the roles of CPU and GPU computing.",
+      "Learn the basics of parallel and distributed computing.",
+      "Understand how computing resources, memory, and storage work together.",
+      "Gain an overview of how computational workloads are executed on HPC systems.",
     ],
 
     requirements: [
-      "Basic understanding of linear programming and optimization concepts",
-      "Familiarity with machine learning or neural networks",
-      "Knowledge of graph theory fundamentals",
-      "Python programming experience",
-      "Understanding of network routing and traffic systems",
-      "Analytical and mathematical problem-solving skills"
+      "Basic understanding of HPC",
+      "Familiarity with CPU and GPU"
     ],
 
     },
@@ -337,15 +321,15 @@ export const courses: Record<string, Course> = {
       "/images/ats.png",
     instructor: {
       name: "Mr Pratik, Mr. Aniket & Mr. Adwait",
-      bio: "Project Engineers",
+      bio: "Module Contributors",
       image:"/images/cdac-logo.png",   
       },
-    duration: "04 weeks",
-    students: "2,450",
-    rating: 4.9,
-    level: "Intermediate",
+    // duration: "02 weeks",
+    // students: "2,450",
+    // rating: 4.9,
+    level: "Basics",
     //price: "$299",
-    moodleLink: "http://10.208.11.173/moodle/",
+    moodleLink: "http://10.208.11.173/moodle/login/index.php",
     
     skills: [
       "Acceptance Test Planning and Execution",

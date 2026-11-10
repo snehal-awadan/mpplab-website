@@ -4,7 +4,7 @@ import {
   BookOpen,
   Clock,
   Users,
-  Star,
+  // Star,
   Award,
   Search,
   Filter,
@@ -25,102 +25,101 @@ export function CoursesPage() {
   const categories = [
     { id: "all", name: "All Courses" },
     { id: "simulation", name: "Simulation" },
-    { id: "Advanced Data Engineering & Infrastructure", name: "Big-Data" },
+    { id: "Advanced Data Engineering & Infrastructure", name: "Data Pipeline" },
     { id: "Machine Learning", name: "AI/ML" },
-    { id: "Mathematical Optimization", name: "Mixed Integer Linear Programming"},
-    { id: "Optimization Techniques", name: "Linear programming" },
-    { id: "Software Testing", name: "ATRC"}
+    { id: "Mathematical Optimization", name: "HPC"},
+    { id: "Optimization Techniques", name: "MOGA" },
+    // { id: "Software Testing", name: "ATRC"}
   ];
 
   const courses = [
+      {
+      id: "milp",
+      title: "NSM-MPPLab HPC System Architecture",
+      category: "Mathematical Optimization",
+      description: "An introductory course that familiarizes learners with the NSM-MPPLab High-Performance Computing (HPC) environment, its computing resources, and the fundamentals of parallel computing.",
+      image: "images/our-platform.png",
+      instructor: "Mr. Pratik",
+      duration: "02 weeks",
+      students: "4,100",
+      //rating: 4.8,
+      level: "Basics",
+      //price: "$199",
+    },
     {
       id: "simulation",
-      title: "Large Simulation",
+      title: "5G Network Simulation and Performance Evaluation in an Urban Environment",
       category: "simulation",
       description:
         "Simulate and Evaluate telecommunication traffic scenarios in 5G mobile networks using the OMNeT++ simulation framework.",
       image:
         "/images/simulation.png",
       instructor: "Mr. Pankaj & Ms. Neha",
-      duration: "04 weeks",
+      duration: "02 weeks",
       students: "2,450",
-       rating: 4.9,
-      level: "Intermediate",
+      //rating: 4.9,
+      level: "Basics",
       // price: "$299",
     },
     {
       id: "datahandler",
-      title: "Optimized Big-Data Pipeline",
+      title: "HPC-Based Distributed Data Pipeline",
       category: "Advanced Data Engineering & Infrastructure",
       description:
         "Design a Framework to efficiently handle data streams, ensuring seamless ingestion, processing, and storage.",
       image:
         "images/dl.png",
       instructor: "Mr Aniket & Mr. Adwait",
-      duration: "04 weeks",
+      duration: "02 weeks",
       students: "1,890",
-      rating: 4.8,
-      level: "Intermediate",
+      //rating: 4.8,
+      level: "Basics",
       //price: "$399",
     },
     {
       id: "aiml",
-      title: "AI/ML",
+      title: "AI/ML-Based Congestion Prediction and Anomaly Detection in Telecom Networks",
       category: "Machine Learning",
       description:
         "Design and develop an AI/ML-based traffic prediction model to accurately forecast network congestion using historical and real-time throughput data.",
       image:
-        "images/ai.png",
+        "images/ai-ml.png",
       instructor: "Mr. Neetiraj & Ms. Snehal",
-      duration: "04 weeks",
+      duration: "02 weeks",
       students: "3,200",
-      rating: 4.5,
-      level: "Intermediate",
+      //rating: 4.5,
+      level: "Basics",
       //price: "$349",
     },
     {
       id: "lpga",
-      title: "Linear Programming & Genetic Algorithm",
+      title: "Multicommodity Network Flow Optimization",
       category: "Optimization Techniques",
       description:
-        "To determine the optimal flow distribution for all commodities that maximizes total throughput from all sources to all destinations, minimizes total transmission cost, and restricts routing exclusively to the K-shortest paths between each source - destination pair.",
+      "The study of the Multicommodity Flow Problem solved by using variants of the Multi-Objective Genetic Algorithm (MOGA) approach rather than the conventional linear programming.",
       image:
-        "images/lp.png",
+        "images/Moga.png",
       instructor: "Mr. Pratik & Mr. Akash",
-      duration: "04 weeks",
+      duration: "02 weeks",
       students: "1,650",
-      rating: 4.7,
-      level: "Intermediate",
+      //rating: 4.7,
+      level: "Basics",
       //price: "$329",
     },
-    {
-      id: "milp",
-      title: "Mixed Integer Linear Programming",
-      category: "Mathematical Optimization",
-      description:
-        "Introduction to  an edge-based Graph Neural Network (GNN) that learns to optimize network traffic routing by mimicking the results of a Mixed Integer Linear Programming (MILP) formulation, aiming to minimize maximum link utilization (MLU) in real time.",
-      image: "images/milp2.png",
-      instructor: "Mr. Saurav",
-      duration: "04 weeks",
-      students: "4,100",
-      rating: 4.8,
-      level: "Intermediate",
-      //price: "$199",
-    },
-    {
-      id: "atrc",
-      title: "Acceptance Test Readiness Criteria",
-      category: "Software Testing",
-      description:
-        "To verify that the system complies with all functional, performance, and safety requirements to ensure readiness for operational deployment.",
-      image:"images/ats.png",
-      instructor: "Mr. Pratik, Mr. Akash. Mr. Aniket & Mr. Adwait",
-      duration: "12 weeks",
-      students: "1,320",
-      rating: 4.6,
-      level: "Intermediate",
-      //price: "$379",
-    },
+    // {
+    //   id: "atrc",
+    //   title: "Acceptance Test Readiness Criteria",
+    //   category: "Software Testing",
+    //   description:
+    //     "To verify that the system complies with all functional, performance, and safety requirements to ensure readiness for operational deployment.",
+    //   image:"images/ats.png",
+    //   instructor: "Mr. Pratik, Mr. Akash. Mr. Aniket & Mr. Adwait",
+    //   duration: "12 weeks",
+    //   students: "1,320",
+    //   rating: 4.6,
+    //   level: "Intermediate",
+    //   //price: "$379",
+    // },
   ];
 
   const filteredCourses = courses.filter((course) => {
@@ -153,7 +152,7 @@ export function CoursesPage() {
           <div className="rounded-[2rem] bg-gradient-to-br from-blue-600 via-blue-700 to-purple-700 px-6 py-16 text-white shadow-2xl sm:px-10 lg:px-14 lg:py-20">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl font-bold mb-6 sm:text-5xl lg:text-6xl">
-                Explore Our Courses
+                Explore MPPLAb Courses
               </h1>
               <p className="text-xl leading-8 text-white/90 lg:text-2xl">
                 Choose from our comprehensive catalog of expert-led courses designed
@@ -167,9 +166,10 @@ export function CoursesPage() {
       {/* Search and Filter */}
       <section className="py-8 px-4 sm:px-6 lg:px-8 bg-white border-b">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col md:flex-row gap-4">
+          <div className="flex flex-col md:flex-row gap-6">
             <div className="flex-1 relative">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5" />
+            
               <Input
                 placeholder="Search courses..."
                 className="pl-10"
@@ -209,12 +209,28 @@ export function CoursesPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {filteredCourses.map((course) => (
+          {/* <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"> */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
+
+            {/* {filteredCourses.map((course) => (
               <Card
                 key={course.id}
-                className="overflow-hidden hover:shadow-xl transition-all duration-300 border-2 hover:border-blue-600"
-              >
+                //className="overflow-hidden hover:shadow-xl transition-all duration-300 border-2 hover:border-blue-600"
+                className="overflow-hidden hover:shadow-xl transition-all duration-300 border-2 hover:border-blue-600 lg:col-span-2"
+              > */}
+
+              {filteredCourses.map((course, index) => (
+          <Card
+            key={course.id}
+            className={`overflow-hidden hover:shadow-xl transition-all duration-300 border-2 hover:border-blue-600 lg:col-span-2 ${
+              filteredCourses.length === 5 && index === 3
+                ? "lg:col-start-2"
+                : filteredCourses.length === 5 && index === 4
+                ? "lg:col-start-4"
+                : ""
+            }`}
+          >
+            
                 <div className="aspect-video overflow-hidden">
                   <img
                     src={course.image}
@@ -222,7 +238,10 @@ export function CoursesPage() {
                     className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
                   />
                 </div>
-                <CardContent className="p-6">
+
+
+
+                <CardContent className="p-6 flex flex-col flex-1">
                   <div className="flex items-center justify-between mb-3">
                     <Badge
                       variant="outline"
@@ -231,8 +250,8 @@ export function CoursesPage() {
                       {course.level}
                     </Badge>
                     <div className="flex items-center gap-1">
-                      <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                      <span className="font-semibold">{course.rating}</span>
+                      {/* <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> */}
+                      {/* <span className="font-semibold">{course.rating}</span> */}
                     </div>
                   </div>
 
@@ -251,14 +270,14 @@ export function CoursesPage() {
                         <Clock className="w-4 h-4" />
                         <span>{course.duration}</span>
                       </div>
-                      <div className="flex items-center gap-1">
+                      {/* <div className="flex items-center gap-1">
                         <Users className="w-4 h-4" />
                         <span>{course.students}</span>
-                      </div>
+                      </div> */}
                     </div>
                   </div>
 
-                  <div className="flex items-center justify-between pt-4 border-t">
+                  <div className="flex items-center justify-between pt-4 border-t mt-auto">
                     <div>
                       <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                         {/* {course.price} */}
@@ -270,6 +289,7 @@ export function CoursesPage() {
                       </Button>
                     </Link>
                   </div>
+                  
                 </CardContent>
               </Card>
             ))}
@@ -297,10 +317,10 @@ export function CoursesPage() {
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
             {[
               {
-                icon: <Award className="w-8 h-8" />,
+                icon: <Award className="w-8 h-8 " />,
                 title: "Certification",
                 description: "Course completion certificate to showcase your learning",
               },
@@ -321,7 +341,9 @@ export function CoursesPage() {
               },
 
             ].map((benefit, index) => (
-              <Card key={index} className="text-center border-2">
+              <Card
+              key={index}
+              className="text-center border-2 hover:shadow-xl hover:-translate-y-1 hover:border-blue-500 transition-all duration-300">
                 <CardContent className="p-6">
                   <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-br from-blue-100 to-purple-100 rounded-full flex items-center justify-center text-blue-600">
                     {benefit.icon}

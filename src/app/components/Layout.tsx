@@ -171,7 +171,7 @@ import { useState, useEffect } from "react";
 import { Outlet, Link, useLocation } from "react-router-dom";
 import { Menu, X, Cpu, Home, Info, Users, BookOpen } from "lucide-react";
 import { Button } from "./ui/button";
-import { FloatingChatbot } from "./FloatingChatbot";
+// import { FloatingChatbot } from "./FloatingChatbot";
 
 export function Layout() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -344,7 +344,7 @@ export function Layout() {
       </footer>
 
       {/* Floating Chatbot */}
-      <FloatingChatbot />
+      {/* <FloatingChatbot /> */}
     </div>
   );
 }

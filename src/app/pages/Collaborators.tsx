@@ -63,7 +63,7 @@ export function Collaborators() {
           <div className="rounded-[2rem] bg-gradient-to-br from-blue-600 via-blue-700 to-purple-700 px-6 py-16 text-white shadow-2xl sm:px-10 lg:px-14 lg:py-20">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl font-bold mb-6 sm:text-5xl lg:text-6xl">
-                Meet Our Contributors
+                Meet MPPLab Contributors
               </h1>
               <p className="text-xl leading-8 text-white/90 lg:text-2xl">
                 Developers and contributors working across system design, implementation, and content development.
@@ -142,7 +142,7 @@ export function Collaborators() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold mb-4">
-              Our{" "}
+              MPPLab{" "}
               <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                 Partners
               </span>
@@ -169,9 +169,9 @@ export function Collaborators() {
       {/* CTA Section */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-600 to-purple-600 text-white">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold mb-6">Join Our Community</h2>
+          <h2 className="text-4xl font-bold mb-6">Join MPPLab Community</h2>
           <p className="text-xl mb-8 text-white/90">
-            Learn from the best and become part of our growing network of tech professionals
+            Learn from the best and become part of MPPLab growing network of tech professionals
           </p>
           
 {/* to make Explore courses re-direct to courses tab*/}

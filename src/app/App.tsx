@@ -22,6 +22,8 @@ import { CoursesPage } from "./pages/CoursesPage";
 import { CourseDetail } from "./pages/CourseDetail";
 import { NotFound } from "./pages/NotFound";
 
+
+
 function App() {
   return (
     <Routes>
@@ -44,5 +46,6 @@ function App() {
 }
 
 export default App;
+
 
 

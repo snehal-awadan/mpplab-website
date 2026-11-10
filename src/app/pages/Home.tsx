@@ -3,7 +3,8 @@ import { ArrowRight, BookOpen, Users, Award, Sparkles } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Card, CardContent } from "../components/ui/card";
 import { MPPLABLogo } from "../components/MPPLABLogo";
-
+import EventNotification from "../pages/EventNotification"
+import AnnouncementBar from "../pages/AnnouncementBar"
 
 export function Home() {
   const features = [
@@ -11,7 +12,7 @@ export function Home() {
       icon: <BookOpen className="w-8 h-8" />,
       title: "Expert-Led Courses",
       description:
-        "Learn from industry professionals with years of hands-on experience",
+        "Learn from industry professionals with hands-on experience",
     },
 
     {
@@ -24,16 +25,16 @@ export function Home() {
       icon: <Sparkles className="w-8 h-8" />,
       title: "AI-Powered Assistance",
       description:
-        "Get instant help from our RAG-based chatbot throughout your learning journey",
+        "Get help from RAG-based chatbot throughout learning journey",
     },
   ];
 
-  const stats = [
-    { value: "50+", label: "Expert Courses" },
-    { value: "10K+", label: "Active Learners" },
-    { value: "95%", label: "Success Rate" },
-    { value: "24/7", label: "AI Support" },
-  ];
+  // const stats = [
+  //   { value: "50+", label: "Expert Courses" },
+  //   { value: "10K+", label: "Active Learners" },
+  //   { value: "95%", label: "Success Rate" },
+  //   { value: "24/7", label: "AI Support" },
+  // ];
 
   return (
     <div>
@@ -43,51 +44,92 @@ export function Home() {
          <div className="absolute inset-0 bg-gradient-to-br from-blue-600/10 via-purple-600/10 to-pink-600/10" />
  
          <div className="relative">
-            <div className="x-[0.5in] overflow-hidden shadow-2xl rounded-3xl">
+            {/* <div className="x-[0.5in] overflow-hidden shadow-2xl rounded-3xl">
                <img
                  src="/images/cdac-pune.png"
                  alt="C-DAC Pune"
-                 className="block w-full h-auto object-contain"
+                 className="block w-full h-auto object-contain" />
+             </div> */}
 
-               />
-             </div>
+
+              {/* New container :
+                - Image container
+                - EventNotification */}
+
+             <div className="space-y-6">
+
+            <div className="x-[0.5in] overflow-hidden shadow-2xl rounded-3xl">
+              <img
+                src="/images/cdac-pune.png"
+                alt="C-DAC Pune"
+                className="block w-full h-auto object-contain"
+              />
+            </div>
+
+
+          </div>             
 
             <div className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-14 lg:px-8">
+              <div className="grid lg:grid-cols-3 gap-10 items-start"></div>
               <div className="mx-auto max-w-5xl space-y-7 text-center">
               
-                <h1 className="text-3xl font-bold leading-tight text-slate-950 sm:text-4xl lg:text-5xl">
-                Learn Parallel Programming and
-                <span className="block">High-Performance Computing</span>
+                <h1 className="text-3xl font-bold leading-tight text-slate-950 sm:text-4xl lg:text-5xl transition-all duration-200 hover:scale-105 hover:black cursor-default ">
+                Advancing Parallel Programming 
+                <span className="block">and High-Performance Computing</span>
               </h1>
 
               <p className="mx-auto max-w-3xl text-xl leading-8 text-gray-600">
-                Explore structured learning in mathematical foundations,
-                parallel programming, and applied computing through practical
-                content, guided study, and project-oriented support.
+                A centralized platform showcasing the technologies, research outcomes, 
+                software solutions, and computational frameworks developed under the MPPLab project.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
+                
                 <Link to="/courses">
                   <Button
                     size="lg"
-                    className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 group"
-                  >
+                    className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 group">
                     Explore Courses
+                    
                     <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-all duration-300 hover:bg-white/25 hover:scale-110 hover:shadow-xl cursor-pointer" />
                   </Button>
                 </Link>
+
                 <Link to="/about">
                   <Button size="lg" variant="outline">
                     Learn More
                   </Button>
                 </Link>
+
+
+               {/* <Link to="/courses">
+                  <Button
+                    size="lg"
+                    className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 group">
+                    Events  
+                    <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-all duration-300 hover:bg-white/25 hover:scale-110 hover:shadow-xl cursor-pointer" />
+                  </Button>
+                </Link> */}
+                
               </div>
             </div>
-          </div>
+          {/* </div>
+        </div> */}
+
+        </div>
+
+        {/* <div className="lg:col-span-1 flex justify-center lg:justify-end -mt -m-18">
+            <EventNotification />
+        </div> */}
+
+        <div className="w-full col-span-full "> 
+          <AnnouncementBar />
+        </div>
+
         </div>
       </section>
 
       {/* Stats Section */}
-      <section className="py-12 bg-white">
+      {/* <section className="py-12 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {stats.map((stat, index) => (
@@ -100,7 +142,7 @@ export function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Features Section */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
@@ -109,7 +151,7 @@ export function Home() {
             <h2 className="text-4xl font-bold mb-4">
               Why Choose{" "}
               <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                MPPLAB
+                MPPLab
               </span>
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
@@ -150,13 +192,13 @@ export function Home() {
             </div>
             <div className="space-y-6">
               <h2 className="text-4xl font-bold">
-                About Our{" "}
+                About MPPLab {" "}
                 <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                   Platform
                 </span>
               </h2>
               <p className="text-lg text-gray-600">
-                MPPLAB is a learning project focused on Mathematical Parallel
+                MPPLab is a learning project focused on Mathematical Parallel
                 Programming Lab work. It connects mathematical thinking with
                 practical programming skills so learners can understand ideas
                 deeply and implement them with confidence.
@@ -170,7 +212,7 @@ export function Home() {
                 <Button
                   size="lg"
                   className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 transition-all duration-300 hover:bg-white/25 hover:scale-110 hover:shadow-xl cursor-pointer">
-                  Learn More About Us
+                  Learn More About MPPLab
                   <ArrowRight className="ml-2 w-4 h-4" />
                 </Button>
               </Link>
@@ -178,6 +220,7 @@ export function Home() {
           </div>
         </div>
       </section>
+
 
       {/* CTA Section */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
@@ -200,7 +243,7 @@ export function Home() {
                 </Link>
                 <Link to="/collaborators">
                   <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-                    Meet Our Team
+                    Meet MPPLab Team
                   </Button>
                 </Link>
               </div>
@@ -211,3 +254,9 @@ export function Home() {
     </div>
   );
 }
+
+
+
+
+
+

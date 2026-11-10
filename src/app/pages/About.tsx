@@ -42,7 +42,7 @@ export function About() {
     },
     {
       icon: <Zap className="w-6 h-6" />,
-      title: "50+ Courses",
+      title: "Courses",
       description: "Across multiple domains",
     },
   ];
@@ -52,7 +52,7 @@ export function About() {
       year: "2021",
       title: "Foundation",
       description:
-        "MPPLab was formally established through collaboration between C-DAC, C-DOT, and IISc Bangalore, laying the groundwork for a unified approach to high productivity computing.",
+        <p> MPPLab was formally established through collaboration between  <strong>C-DAC Pune , C-DOT Delhi, and IISc Bangalore </strong> laying the groundwork for a unified approach to high productivity computing.</p>,
     },
 
     {
@@ -65,7 +65,8 @@ export function About() {
     {
       year: "2024-25",
       title: "System Integration",
-      description: "Large-scale HPC systems and indigenous technologies were deployed under the National Supercomputing Mission (NSM), creating the distributed “virtual laboratory” environment for MPPLab.",
+      description: 
+      <p> Large-scale HPC systems and indigenous technologies were deployed under the National Supercomputing Mission (NSM), creating the distributed <strong> “virtual laboratory” </strong> environment for MPPLab.</p> ,
     },
 
     {
@@ -118,37 +119,80 @@ export function About() {
         </div>
       </section>
 
+
       {/* Our Story */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <img
-                src = 'images/our_story.png'
-                alt="Online learning"
-                className="rounded-3xl shadow-2xl"
-              />
-            </div>
-            <div className="space-y-6">
-              <h2 className="text-4xl font-bold">
-                Our{" "}
-                <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                  Story
-                </span>
-              </h2>
 
-              <p className="text-lg text-gray-600 text-justify">
-              MPPLab <b>(Mathematical Programming in Parallel Laboratory)</b> is a virtual initiative focused 
-              on building a Unified Architecture for High Productivity Computing.
-              </p>
 
-              <p className="text-lg text-gray-600 text-justify">
-              It aims to support developers and researchers in designing and testing advanced algorithms through 
-              a structured, scalable environment. By combining modular system design with practical applications, 
-              MPPLab bridges the gap between theoretical computation and real-world implementation.
-              </p>
-            </div>
-          </div>
+
+{/* Story Introduction */}
+<div className="max-w-4xl mx-auto text-center space-y-6 mb-12">
+  {/* <p className="text-sm font-semibold uppercase tracking-widest text-blue-600">
+    About the Laboratory
+  </p> */}
+
+  <h2 className="text-4xl sm:text-3xl font-bold">
+    A Unified Environment for{" "}
+    <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+      High-Productivity Computing
+    </span>
+  </h2>
+
+  <div className="space-y-4">
+  <p className="text-lg text-gray-600 leading-relaxed">
+   <b>M</b>athematical <b>P</b>rogramming in <b>P</b>arallel <b>Lab</b>oratory is a
+    virtual High-Performance Computing (HPC) initiative designed
+    to provide a unified environment for high-productivity computing.
+  </p>
+
+  <p className="text-lg text-gray-600 leading-relaxed">
+    It brings together <b>SMP and Cray</b> cluster architectures, combining
+    shared-memory and distributed-memory computing capabilities.
+  </p>
+
+  <p className="text-lg text-gray-600 leading-relaxed">
+    The laboratory provides a platform for learning, experimentation,
+    application scaling, and performance evaluation across diverse
+    computing resources.
+  </p>
+</div>
+
+</div>
+
+{/* Infrastructure Image */}
+<div className="mb-10">
+  <img
+    src="images/our-platform.png"
+    alt="NSM-MPPLab HPC Infrastructure"
+    className="w-full h-[280px] sm:h-[500px] object-cover rounded-2xl shadow-xl"
+  />
+</div>
+
+{/* Architecture Highlights */}
+<div className="grid md:grid-cols-3 gap-6 ">
+  <div className="p-6 rounded-2xl bg-blue-50 border border-blue-100  hover:border-blue-500 hover:shadow-lg transition-all duration-300">
+    <h3 className="text-center text-xl font-bold text-gray-900 mb-2">SMP Architecture</h3>
+    <p className="text-gray-600 text-center">
+      Shared-memory computing environment for computational workloads.
+    </p>
+  </div>
+
+  <div className="p-6 rounded-2xl bg-blue-50 border border-blue-100  hover:border-blue-500 hover:shadow-lg transition-all duration-300">
+    <h3 className="text-center text-xl font-bold text-gray-900 mb-2">Cray Cluster</h3>
+    <p className="text-gray-600 text-center">
+      Cluster-based computing environment supporting distributed processing.
+    </p>
+  </div>
+
+  <div className="p-6 rounded-2xl bg-blue-50 border border-blue-100  hover:border-blue-500 hover:shadow-lg transition-all duration-300">
+    <h3 className="text-center text-xl font-bold text-gray-900 mb-2">Unified HPC Environment</h3>
+    <p className="text-gray-600 text-center">
+      An integrated platform for learning, experimentation, and application scaling.
+    </p>
+  </div>
+</div>
+
         </div>
       </section>
 
@@ -174,7 +218,7 @@ export function About() {
                 </div>
                 <Card className="flex-1 border-2">
                   <CardContent className="p-6">
-                    <h3 className="text-xl font-semibold mb-2">{item.title}</h3>
+                    <h3 className="text-xl font-semibold mb-2 ">{item.title}</h3>
                     <p className="text-gray-600">{item.description}</p>
                   </CardContent>
                 </Card>
@@ -188,7 +232,7 @@ export function About() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl font-bold text-center mb-16">
-            Our{" "}
+            MPPLab{" "}
             <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
               Impact
             </span>
