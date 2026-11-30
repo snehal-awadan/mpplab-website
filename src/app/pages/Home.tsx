@@ -60,27 +60,68 @@ export function Home() {
 
             <div className="x-[0.5in] overflow-hidden shadow-2xl rounded-3xl">
               <img
-                src="/images/cdac-pune.png"
+               // src="/images/cdac-pune.png"
+                //src = "images/mpplab-nsm-dst.jpg"
+                src = 'images/image1.jpg'
                 alt="C-DAC Pune"
                 className="block w-full h-auto object-contain"
               />
             </div>
 
-
           </div>             
+
+<div className="space-y-6">
+
+  <div className="relative overflow-hidden shadow-2xl rounded-3xl">
+
+    {/* Original Background Image */}
+    {/* <img
+      src="images/Pasted image.png"
+      alt="MPPLab"
+      className="block w-full h-auto object-contain"
+    /> */}
+
+    {/* Text Block on Left Side */}
+    <div className="absolute left-[5%] top-[35%] w-[43%]">
+
+      {/* Main Heading */}
+      <h1
+        //className="font-bold text-[#092B7A] text-[clamp(28px,3vw,60px)] leading-tight text-left"
+        //className="font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent text-[clamp(28px,3vw,60px)] leading-tight text-left"
+        className="font-sans font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent text-[clamp(28px,3vw,60px)] leading-tight text-left"
+
+  // style={{ fontFamily: "Arial, sans-serif" }}
+
+        //style={{ fontFamily: "Arial, sans-serif" }}
+      >
+        <b>MPPLab</b>
+      </h1>
+
+      {/* Funding Acknowledgement */}
+      <p
+        className="mt-3 font-medium text-[#092B7A] text-[clamp(13px,1.4vw,30px)] leading-snug text-left"
+        style={{ fontFamily: "Arial, sans-serif" }}
+      >
+        Funded by NSM, MeitY
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
 
             <div className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 sm:pt-14 lg:px-8">
               <div className="grid lg:grid-cols-3 gap-10 items-start"></div>
               <div className="mx-auto max-w-5xl space-y-7 text-center">
               
                 <h1 className="text-3xl font-bold leading-tight text-slate-950 sm:text-4xl lg:text-5xl transition-all duration-200 hover:scale-105 hover:black cursor-default ">
-                Advancing Parallel Programming 
-                <span className="block">and High-Performance Computing</span>
+                Mathematical Programming in Parallel
+                <span className="block">Laboratory  </span>
               </h1>
 
               <p className="mx-auto max-w-3xl text-xl leading-8 text-gray-600">
-                A centralized platform showcasing the technologies, research outcomes, 
-                software solutions, and computational frameworks developed under the MPPLab project.
+              High Impact Applications of Optimizations and statatics (Big-Data) on Multi-Pletaflop Systems
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 
@@ -185,7 +226,7 @@ export function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <img
-                src = '/images/our-platform.png'
+                src = '/images/mpplab-system-2.png'
                 alt="Data science and AI"
                 className="rounded-3xl shadow-2xl"
               />

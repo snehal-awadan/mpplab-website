@@ -161,13 +161,15 @@ export function About() {
 </div>
 
 {/* Infrastructure Image */}
-<div className="mb-10">
+{/* <div className="mb-10">
   <img
     src="images/our-platform.png"
     alt="NSM-MPPLab HPC Infrastructure"
     className="w-full h-[280px] sm:h-[500px] object-cover rounded-2xl shadow-xl"
+    //className="w-full h-[400px] sm:h-[650px] object-cover rounded-2xl shadow-xl"
+
   />
-</div>
+</div> */}
 
 {/* Architecture Highlights */}
 <div className="grid md:grid-cols-3 gap-6 ">
