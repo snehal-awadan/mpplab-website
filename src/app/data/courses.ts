@@ -281,7 +281,7 @@ export const courses: Record<string, Course> = {
       "/images/our-platform.png",
     instructor: {
       name: "Mr Pratik",
-      bio: "Module Contributors",
+      bio: "Module Contributor",
       image:"/images/cdac-logo.png",   
       },
     // duration: "02 weeks",
